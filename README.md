@@ -31,4 +31,4 @@ I'm improving my backend development skills through personal projects and lookin
 
 Check out my portfolio to see some of my projects and work:
 
-🌐 [joaquinmarquez.dev](https://portafolio-joakomar.vercel.app/)****
+🌐 [joaquinmarquez.dev](https://portafolio-joakomar.vercel.app/)
