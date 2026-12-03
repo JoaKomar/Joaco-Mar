@@ -1,4 +1,4 @@
-# Hi, I'm Joaquin 👋
+# Hi, I'm Joaquin 
 
 I'm a Computer Science student currently focused on backend development with Python.
 
@@ -27,8 +27,8 @@ I'm improving my backend development skills through personal projects and lookin
 
 - [LinkedIn](https://www.linkedin.com/)
 
-Portfolio
+### Portfolio
 
 Check out my portfolio to see some of my projects and work:
 
-🌐 joaquinmarquez.dev
+🌐 [joaquinmarquez.dev](https://portafolio-joakomar.vercel.app/)****
